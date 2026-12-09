@@ -1,0 +1,106 @@
+/* 
+===================================================
+CSS RESET & TYPOGRAPHY
+=================================================== 
+*/
+
+*,
+*::before,
+*::after{
+    box-sizing:border-box;
+}
+
+h1,
+h2,
+h3{
+ font-family: Georgia, 'Times New Roman', Times, serif;
+}
+h1{
+    margin:0;
+    color:black;
+    font-size: 2.5rem;
+    letter-spacing: 0.03rem;
+}
+h2{
+    margin:0 0.2rem;
+    color: black ;
+    font-size: 1.15rem;
+    letter-spacing:0.03rem;
+}
+h3{
+    margin: 0 0 0.1rem;
+    color: black;
+    font-size:1.35rem;
+
+}
+p{
+    margin-top:0;
+    margin-bottom: 0.5rem;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+/* 
+===================================================
+BODY
+=================================================== 
+*/
+body{
+    margin:0;
+    background-color: #4A3829;
+    color: #252522;
+    font-size:1rem;
+    line-height: 1.6;
+}
+main{
+    padding: 0.75rem;
+}
+/* 
+===================================================
+TRADING CARD
+=================================================== 
+*/
+.trading-card{
+    width:23rem;
+    max-width:100%;
+    margin: 1rem auto;
+    padding:1rem;
+    border:0.25rem solid;
+    background-color:#766044;
+    /* B0X SHADOW GOES HERE*/
+    box-shadow:0.4rem 0.4rem 0 #A66B32;
+    font-size: 0.75rem;
+    line-height: 1.35rem;
+}
+
+.card-header {
+    margin-bottom:0.6rem;
+    text-align: center;
+}
+
+.creature-type{
+    margin: 0.0.25rem;
+    color: #252522;
+    font-size: 0.8rem;
+    font-weight:700;
+    letter-spacing: 0.12rem;
+    text-transform:uppercase;
+}
+
+.creatur-figure{
+    margin: 0 0.65rem;
+    border: 0.2rem solid black;
+    background-color:skyblue ;
+
+}
+
+.creature-figure img{
+    display: block;
+    width:100%;
+    object-fit:cover;
+}
+
+.creature-figure figcaption{
+    padding:0.2rem;
+    color:#c5a66a;
+    font-size:0.8rem;
+    text-align:center;
+}

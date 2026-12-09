@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scaled=1">
+<title>FlexDemo</title>
+
+<!--<link rel="stylesheet"href="xxxx.css">-->
+<style>
+
+
+*{
+    box-sizing:border-box;
+}
+
+
+
+
+
+body {
+background-color: #fff;
+background-image:url("indy copy.png");
+background-repeat: no-repeat;
+color: #000;
+font-size:lem;
+font-family:sans-serif;
+}
+
+.flex-container{
+
+    display:flex;
+    flex-wrap:wrap;
+    /*border-right:1px solid#000;
+    border-left:1px solid#000;
+    border-top:1px dashed#000;*/
+}
+
+.flex-item{
+    /*background-color:#f1f1f1;*/
+    padding:15px;
+    text-align:left;
+    font-size:1.2em;
+    flex:33.3%;
+}
+
+#wrapper{
+    width:80%;
+    margin-left:10%;
+
+}
+img{
+    border:1px solid#000;
+}
+
+/* on screens that are 600px wid eor less, make the columms stack on top of each other instead of next to each other.*/
+
+
+@media (max-width:600px) {
+.flex-item {
+font-size:1.25em;
+line-height:1.7em;
+background-color:#fff;
+color:#000;
+}
+body{
+background-color:#313131;
+color:#fff;
+
+}
+}
+</style>
+</head>
+
+
+<body>
+<div id="wrapper">
+<h1>Car stuff</h1>
+<p>in this exampple, we change the percentage of
+    flex to create different layouts for different 
+    screen sizes</p>
+    <P><strong>Resize the broswer window to see the
+        effect </strong></P>
+
+        <div class="flex-container">
+            <div class="flex-item"><img src="mustang copy.jpg" alt="mustang"> </div>
+            <div class="flex-item"><h4>Mustangs are cars</h4></div>
+            <div class="flex-item">a mustang is a car that came out in 1964. the first model was actually called 1964 and a half.
+                 this was an inexpensive alternate "sport car". the only sporty thing about it was that it was a small two-door car
+                that was relatively lightweight. it became a classic vehicle cherished by millions of people.</div>
+
+            </div>
+<!--</div>-->
+
+<div class="flex-container">
+    <div class="flex-item"><img src="vintage copy.jpg" alt="vintage"> </div>
+    <div class="flex-item"><h4>Some cars are vintage</h4></div>
+    <div class="flex-item">Although some old cars are just old cars, some are considered "vintage". 
+        I guess people become attached to certain things that still look good today. 
+        I don't remember older cars having a dashboard full of gauages, so I think this is a customized old car.</div>
+
+    </div>
+<!--</div>-->
+
+<div class="flex-container">
+    <div class="flex-item"><img src="lego copy.jpg" alt="lego"> </div>
+    <div class="flex-item"><h4>Some cars are toys</h4></div>
+    <div class="flex-item">One thing is certain. When you are driving a car, you need to pay attention to what you are doing. 
+        Thankfully, we have law enforcement officers who try to maintain common sense by apprehending speeders and reckless drivers and citing them with fines.
+         Unfortunately, that doesn't stop the overarching problem of people being distracted by their cell phones or simply not being a safe driver. 
+        I can't believe how many people risk accidents and injury just to get to the next red light faster.</div>
+
+    </div>
+</div>
+
+
+</body>
+
+
+
+
+</html>
